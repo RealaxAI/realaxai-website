@@ -1027,7 +1027,7 @@
   </script>
   <!-- SECTION 0 · NAVIGATION -->
   <nav id="main-nav" class="nav-blur">
-    <div class="max-w-7xl mx-auto px-6 md:px-8">
+    <div class="max-w-7xl mx-auto px-6 md:px-8" style="background-color: #040d1e;">
       <div class="flex items-center justify-between h-16 md:h-[72px]">
         <!-- Logo -->
         <a href="#" class="flex items-center gap-2.5 group" id="nav-logo">
@@ -1579,16 +1579,16 @@
     }
   </script>
   <!-- SECTION 2 · VIDEO + BRAND INTRO -->
-  <section id="brand" class="relative py-28 md:py-40 section-divider overflow-hidden">
+<section id="brand" class="relative py-28 md:py-40 section-divider overflow-hidden">
     <div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <!-- Left: video frame -->
         <div class="reveal order-2 lg:order-1">
           <div style="isolation: isolate; opacity: 1 !important;">
-            <div class="video-frame rounded-2xl overflow-hidden relative" style="aspect-ratio:16/9;min-height:280px;">
-              <div class="absolute inset-0 mesh-bg opacity-40 pointer-events-none"></div>
+            <div class="rounded-2xl overflow-hidden relative" style="min-height:280px;">
+              <div class="absolute inset-x-0 top-0 opacity-40 pointer-events-none" style="height:calc(100% - 42px);background:var(--mesh-bg);"></div>
               <div class="absolute inset-0">
-                <video id="brandVideo" class="w-full h-full object-cover" playsinline controls preload="metadata">
+                <video id="brandVideo" class="h-full object-contain" playsinline controls preload="metadata">
                   <source
                     src="https://rems-bucket-20250330.s3.us-east-2.amazonaws.com/vedio/%E6%B4%BB%E5%8A%9B%E5%A5%B3%E7%94%9F%E7%89%88(1).mp4"
                     type="video/mp4">
@@ -2866,180 +2866,364 @@
     </div>
   </section>
   <!--SECTION 8 · COMPARISON + SECURITY-->
-  <section class="relative py-28 md:py-40 section-divider overflow-hidden" id="compare">
-    <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-8">
-      <div class="text-center mb-16 reveal">
-        <div
-          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-slate-700/50 text-xs text-slate-400 mb-5">
-          Key Differentiators
-        </div>
-        <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight mb-4">
-          Why Choose <span class="text-gradient">Realax AI</span>?
-        </h2>
-        <p class="text-slate-400 max-w-2xl mx-auto text-base">Compared with established industry solutions, we deliver
-          deeper AI-powered automation and flexible local deployment options</p>
+<section class="relative py-28 md:py-40 section-divider overflow-hidden" id="compare">
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-8">
+    <div class="text-center mb-16 reveal">
+      <div
+        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-slate-700/50 text-xs text-slate-400 mb-5">
+        Key Differentiators
       </div>
+      <h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight mb-4">
+        Why Choose <span class="text-gradient">Realax AI</span>?
+      </h2>
+      <p class="text-slate-400 max-w-2xl mx-auto text-base">Compared with established industry solutions, we deliver
+        deeper AI-powered automation and flexible local deployment options</p>
+    </div>
 
-      <div class="grid lg:grid-cols-[3fr_2fr] gap-12">
-        <div class="reveal">
-          <div class="glass rounded-2xl overflow-hidden border border-blue-500/20">
-            <div class="px-6 py-4 border-b border-white/5">
-              <p class="text-sm font-semibold text-white">How Realax Compares</p>
+    <div class="grid lg:grid-cols-[3fr_2fr] gap-12">
+      <div class="reveal">
+        <div class="glass rounded-2xl overflow-hidden border border-blue-500/20 hidden md:block">
+          <div class="px-6 py-4 border-b border-white/5">
+            <p class="text-sm font-semibold text-white">How Realax Compares</p>
+          </div>
+          <div class="overflow-x-auto [-webkit-overflow-scrolling:touch]">
+            <table class="w-full min-w-[640px] text-xs">
+              <thead>
+                <tr class="border-b border-white/5">
+                  <th class="text-left px-3 py-2.5 text-[11px] text-slate-400 font-medium">Capability</th>
+                  <th class="px-2 py-2.5 text-center min-w-[70px]">
+                    <span class="text-[11px] font-semibold text-emerald-400">Realax</span>
+                  </th>
+                  <th class="px-2 py-2.5 text-center min-w-[80px]">
+                    <span class="text-[11px] text-slate-500">Yardi Voyager</span>
+                  </th>
+                  <th class="px-2 py-2.5 text-center min-w-[75px]">
+                    <span class="text-[11px] text-slate-500">AppFolio</span>
+                  </th>
+                  <th class="px-2 py-2.5 text-center min-w-[90px]">
+                    <span class="text-[11px] text-slate-500">Typical PM Tools</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/5">
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Property Operations Automation</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Full</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Partial</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Basic</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">Manual</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Investment & Asset Reporting</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Auto</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Manual only</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Limited</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">AI Agent Workflows</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Built-in</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Chatbot only</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Market & Competitor Monitoring</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Live</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Regulatory Change Alerts</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Auto</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Private / Local Deployment</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Available</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Cloud only</td>
+                  <td class="px-2 py-2.5 text-center text-amber-400 text-[11px]">Cloud only</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">N/A</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">Context & Operational Memory</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes-Core</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">None</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="px-3 py-2.5 text-[11px] text-slate-300">No Data Migration Required</td>
+                  <td class="px-2 py-2.5 text-center text-emerald-400 text-[11px]">Yes</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">Required</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">Required</td>
+                  <td class="px-2 py-2.5 text-center text-slate-500 text-[11px]">Required</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="md:hidden space-y-4">
+          <p class="text-sm font-semibold text-white mb-2">How Realax Compares</p>
+
+          <!-- Card 1 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Property Operations Automation</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Full</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-amber-400 mt-1">Partial</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-amber-400 mt-1">Basic</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">Manual</div>
+              </div>
             </div>
-            <div class="overflow-x-auto">
-              <table class="w-full text-sm">
-                <thead>
-                  <tr class="border-b border-white/5">
-                    <th class="text-left px-4 py-3 text-xs text-slate-400 font-medium">Capability</th>
-                    <th class="px-3 py-3 text-center">
-                      <span class="text-xs font-semibold text-emerald-400">Realax</span>
-                    </th>
-                    <th class="px-3 py-3 text-center">
-                      <span class="text-xs text-slate-500">Yardi Voyager</span>
-                    </th>
-                    <th class="px-3 py-3 text-center">
-                      <span class="text-xs text-slate-500">AppFolio</span>
-                    </th>
-                    <th class="px-3 py-3 text-center">
-                      <span class="text-xs text-slate-500">Typical PM Tools</span>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-white/5">
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Property Operations Automation</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Full</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Partial</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Basic</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">Manual</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Investment & Asset Reporting</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Auto</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Manual only</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Limited</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">AI Agent Workflows</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Built-in</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Chatbot only</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Market & Competitor Monitoring</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Live</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Regulatory Change Alerts</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Auto</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Private / Local Deployment</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Available</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Cloud only</td>
-                    <td class="px-3 py-3 text-center text-amber-400 text-xs">Cloud only</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">N/A</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">Context & Operational Memory</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes-Core</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">None</td>
-                  </tr>
-                  <tr class="hover:bg-white/[0.02] transition-colors">
-                    <td class="px-4 py-3 text-xs text-slate-300">No Data Migration Required</td>
-                    <td class="px-3 py-3 text-center text-emerald-400 text-xs">Yes</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">Required</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">Required</td>
-                    <td class="px-3 py-3 text-center text-slate-500 text-xs">Required</td>
-                  </tr>
-                </tbody>
-              </table>
+          </div>
+          <!-- Card 2 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Investment & Asset Reporting</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Auto</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-amber-400 mt-1">Manual only</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-amber-400 mt-1">Limited</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card3 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">AI Agent Workflows</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Built-in</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-amber-400 mt-1">Chatbot only</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card4 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Market & Competitor Monitoring</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Live</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card5 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Regulatory Change Alerts</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Auto</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card6 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Private / Local Deployment</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Available</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-amber-400 mt-1">Cloud only</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-amber-400 mt-1">Cloud only</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">N/A</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card7 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">Context & Operational Memory</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes-Core</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">None</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card8 -->
+          <div class="glass rounded-xl p-4 border border-blue-500/20">
+            <div class="text-white text-sm font-medium mb-3">No Data Migration Required</div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-emerald-400 font-medium">Realax</div>
+                <div class="text-slate-300 mt-1">Yes</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Yardi Voyager</div>
+                <div class="text-slate-500 mt-1">Required</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">AppFolio</div>
+                <div class="text-slate-500 mt-1">Required</div>
+              </div>
+              <div class="bg-white/5 rounded-lg p-2">
+                <div class="text-slate-400 font-medium">Typical PM Tools</div>
+                <div class="text-slate-500 mt-1">Required</div>
+              </div>
             </div>
           </div>
         </div>
-        <div class="reveal" style="transition-delay:0.15s">
-          <div class="glass rounded-2xl p-6 border border-blue-500/20 h-full">
-            <div class="flex items-center gap-3 mb-6">
-              <div class="w-10 h-10 rounded-xl flex items-center justify-center"
-                style="background:rgba(26,86,214,0.22);border:1px solid rgba(59,130,246,0.25);">
-                <i data-lucide="lock" class="w-5 h-5 text-blue-400"></i>
+      </div>
+      <div class="reveal" style="transition-delay:0.15s">
+        <div class="glass rounded-2xl p-6 border border-blue-500/20 h-full">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center"
+              style="background:rgba(26,86,214,0.22);border:1px solid rgba(59,130,246,0.25);">
+              <i data-lucide="lock" class="w-5 h-5 text-blue-400"></i>
+            </div>
+            <div>
+              <h3 class="text-white font-semibold">Enterprise-Grade Data Security</h3>
+              <p class="text-xs text-slate-400">Your data stays in your control</p>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="glass-light rounded-xl p-4 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
+                style="background:rgba(26,86,214,0.22);">
+                <i data-lucide="server" class="w-4 h-4 text-blue-400"></i>
               </div>
               <div>
-                <h3 class="text-white font-semibold">Enterprise-Grade Data Security</h3>
-                <p class="text-xs text-slate-400">Your data stays in your control</p>
+                <p class="text-sm text-white font-medium">Private Deployment</p>
+                <p class="text-xs text-slate-400 mt-0.5">Deploy on your own infrastructure, no third-party data storage</p>
               </div>
             </div>
-
-            <div class="space-y-4">
-              <div class="glass-light rounded-xl p-4 flex items-start gap-3">
-                <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
-                  style="background:rgba(26,86,214,0.22);">
-                  <i data-lucide="server" class="w-4 h-4 text-blue-400"></i>
-                </div>
-                <div>
-                  <p class="text-sm text-white font-medium">Private Deployment</p>
-                  <p class="text-xs text-slate-400 mt-0.5">Deploy on your own infrastructure, no third-party data
-                    storage</p>
-                </div>
+            <div class="glass-light rounded-xl p-4 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
+                style="background:rgba(26,86,214,0.22);">
+                <i data-lucide="key" class="w-4 h-4 text-blue-400"></i>
               </div>
-              <div class="glass-light rounded-xl p-4 flex items-start gap-3">
-                <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
-                  style="background:rgba(26,86,214,0.22);">
-                  <i data-lucide="key" class="w-4 h-4 text-blue-400"></i>
-                </div>
-                <div>
-                  <p class="text-sm text-white font-medium">AES-256 Encryption</p>
-                  <p class="text-xs text-slate-400 mt-0.5">Dual encryption for transit & rest, full tenant-level
-                    isolation</p>
-                </div>
+              <div>
+                <p class="text-sm text-white font-medium">AES-256 Encryption</p>
+                <p class="text-xs text-slate-400 mt-0.5">Dual encryption for transit & rest, full tenant-level isolation</p>
               </div>
-              <div class="glass-light rounded-xl p-4 flex items-start gap-3">
-                <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
-                  style="background:rgba(26,86,214,0.22);">
-                  <i data-lucide="users-2" class="w-4 h-4 text-blue-400"></i>
-                </div>
-                <div>
-                  <p class="text-sm text-white font-medium">Role-Based Access Control</p>
-                  <p class="text-xs text-slate-400 mt-0.5">Granular permission configuration for different user roles
-                  </p>
-                </div>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
+                style="background:rgba(26,86,214,0.22);">
+                <i data-lucide="users-2" class="w-4 h-4 text-blue-400"></i>
               </div>
-              <div class="glass-light rounded-xl p-4 flex items-start gap-3">
-                <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
-                  style="background:rgba(26,86,214,0.22);">
-                  <i data-lucide="file-search" class="w-4 h-4 text-blue-400"></i>
-                </div>
-                <div>
-                  <p class="text-sm text-white font-medium">Full Operation Audit Logs</p>
-                  <p class="text-xs text-slate-400 mt-0.5">Complete audit trail for every system action</p>
-                </div>
+              <div>
+                <p class="text-sm text-white font-medium">Role-Based Access Control</p>
+                <p class="text-xs text-slate-400 mt-0.5">Granular permission configuration for different user roles</p>
               </div>
-              <div class="glass-light rounded-xl p-4 flex items-start gap-3">
-                <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
-                  style="background:rgba(26,86,214,0.22);">
-                  <i data-lucide="download" class="w-4 h-4 text-blue-400"></i>
-                </div>
-                <div>
-                  <p class="text-sm text-white font-medium">Self-Owned & Exportable Data</p>
-                  <p class="text-xs text-slate-400 mt-0.5">Export full dataset anytime, no vendor lock-in</p>
-                </div>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
+                style="background:rgba(26,86,214,0.22);">
+                <i data-lucide="file-search" class="w-4 h-4 text-blue-400"></i>
+              </div>
+              <div>
+                <p class="text-sm text-white font-medium">Full Operation Audit Logs</p>
+                <p class="text-xs text-slate-400 mt-0.5">Complete audit trail for every system action</p>
+              </div>
+            </div>
+            <div class="glass-light rounded-xl p-4 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex-shrink-0 flex items-center justify-center"
+                style="background:rgba(26,86,214,0.22);">
+                <i data-lucide="download" class="w-4 h-4 text-blue-400"></i>
+              </div>
+              <div>
+                <p class="text-sm text-white font-medium">Self-Owned & Exportable Data</p>
+                <p class="text-xs text-slate-400 mt-0.5">Export full dataset anytime, no vendor lock-in</p>
               </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
   <!--SECTION 9 · PRICING-->
   <section id="pricing" class="relative py-28 md:py-40 section-divider overflow-hidden">
     <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
